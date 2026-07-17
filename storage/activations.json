@@ -1,0 +1,30 @@
+{
+  "1523108129242484746": {
+    "discordUserId": "1221550661263429787",
+    "minecraftUsername": "x1",
+    "note": "hagsd",
+    "status": "rejected",
+    "createdAt": "2026-07-04T23:27:39.944Z",
+    "decidedBy": "1221550661263429787",
+    "decidedAt": "2026-07-04T23:27:50.786Z"
+  },
+  "mc:x1": {
+    "status": "rejected",
+    "discordUserId": "1221550661263429787",
+    "decidedAt": "2026-07-04T23:27:50.786Z"
+  },
+  "1523108353167855707": {
+    "discordUserId": "1221550661263429787",
+    "minecraftUsername": "z1",
+    "note": "efwa",
+    "status": "approved",
+    "createdAt": "2026-07-04T23:28:33.135Z",
+    "decidedBy": "1221550661263429787",
+    "decidedAt": "2026-07-04T23:28:39.240Z"
+  },
+  "mc:z1": {
+    "status": "approved",
+    "discordUserId": "1221550661263429787",
+    "decidedAt": "2026-07-04T23:28:39.240Z"
+  }
+}

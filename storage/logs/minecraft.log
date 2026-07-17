@@ -1,0 +1,647 @@
+[2026-07-03T03:37:31.288Z] [INFO] حدث Spawn: البوت جاهز داخل العالم
+[2026-07-03T03:37:31.295Z] [INFO] تم تفعيل نظام السلوك الطبيعي (حركة/نظر/نوم/أكل)
+[2026-07-03T03:37:33.060Z] [DEBUG] تعذر النوم: the bed is too far
+[2026-07-03T03:37:36.067Z] [DEBUG] تعذر النوم: the bed is too far
+[2026-07-03T03:37:39.182Z] [INFO] حان الليل، البوت ذهب للنوم في أقرب سرير 🛏️
+[2026-07-03T03:39:10.256Z] [INFO] تم تغيير وقت السيرفر إلى ليل 🌙
+[2026-07-03T03:39:12.578Z] [INFO] حان الليل، البوت ذهب للنوم في أقرب سرير 🛏️
+[2026-07-03T03:39:20.548Z] [INFO] تم تغيير طقس السيرفر إلى مطر 🌧️
+[2026-07-03T03:44:09.439Z] [INFO] تم إرسال أمر طرد اللاعب x1 (السبب: هاك)
+[2026-07-03T03:45:01.233Z] [INFO] تم إرسال أمر حظر اللاعب x1 (السبب: يي)
+[2026-07-03T03:46:21.017Z] [INFO] تم إرسال أمر طرد اللاعب x1 (السبب: d)
+[2026-07-03T03:47:36.178Z] [DEBUG] فشل فحص حالة السيرفر: Server is offline or unreachable
+[2026-07-03T03:48:07.461Z] [DEBUG] فشل فحص حالة السيرفر: Server is offline or unreachable
+[2026-07-03T03:50:25.922Z] [DEBUG] تعذر النوم: cant click the bed
+[2026-07-03T03:50:28.940Z] [DEBUG] تعذر النوم: the bed is too far
+[2026-07-03T03:50:31.954Z] [DEBUG] تعذر النوم: the bed is too far
+[2026-07-03T03:50:34.969Z] [DEBUG] تعذر النوم: the bed is too far
+[2026-07-03T03:50:37.979Z] [DEBUG] تعذر النوم: the bed is too far
+[2026-07-03T03:50:40.996Z] [DEBUG] تعذر النوم: the bed is too far
+[2026-07-03T03:50:44.003Z] [DEBUG] تعذر النوم: cant click the bed
+[2026-07-03T03:50:47.015Z] [DEBUG] تعذر النوم: cant click the bed
+[2026-07-03T03:50:50.024Z] [DEBUG] تعذر النوم: cant click the bed
+[2026-07-03T03:50:53.035Z] [DEBUG] تعذر النوم: cant click the bed
+[2026-07-03T03:50:56.044Z] [DEBUG] تعذر النوم: cant click the bed
+[2026-07-03T03:50:59.053Z] [DEBUG] تعذر النوم: cant click the bed
+[2026-07-03T03:51:02.060Z] [DEBUG] تعذر النوم: cant click the bed
+[2026-07-03T03:51:05.072Z] [DEBUG] تعذر النوم: cant click the bed
+[2026-07-03T03:51:08.077Z] [DEBUG] تعذر النوم: cant click the bed
+[2026-07-03T03:51:11.084Z] [DEBUG] تعذر النوم: cant click the bed
+[2026-07-03T03:51:14.098Z] [DEBUG] تعذر النوم: cant click the bed
+[2026-07-03T03:51:17.102Z] [DEBUG] تعذر النوم: cant click the bed
+[2026-07-03T03:51:20.116Z] [DEBUG] تعذر النوم: cant click the bed
+[2026-07-03T03:51:23.130Z] [DEBUG] تعذر النوم: cant click the bed
+[2026-07-03T03:51:26.141Z] [DEBUG] تعذر النوم: the bed is too far
+[2026-07-03T03:51:29.149Z] [DEBUG] تعذر النوم: the bed is too far
+[2026-07-03T03:51:32.161Z] [DEBUG] تعذر النوم: the bed is too far
+[2026-07-03T03:51:35.169Z] [DEBUG] تعذر النوم: the bed is too far
+[2026-07-03T03:51:38.174Z] [DEBUG] تعذر النوم: the bed is too far
+[2026-07-03T03:51:41.186Z] [DEBUG] تعذر النوم: cant click the bed
+[2026-07-03T03:51:44.198Z] [DEBUG] تعذر النوم: cant click the bed
+[2026-07-03T03:51:47.219Z] [DEBUG] تعذر النوم: cant click the bed
+[2026-07-03T03:51:50.229Z] [DEBUG] تعذر النوم: cant click the bed
+[2026-07-03T03:51:53.246Z] [DEBUG] تعذر النوم: cant click the bed
+[2026-07-03T03:51:56.263Z] [DEBUG] تعذر النوم: cant click the bed
+[2026-07-03T03:51:59.271Z] [DEBUG] تعذر النوم: cant click the bed
+[2026-07-03T03:52:02.292Z] [DEBUG] تعذر النوم: cant click the bed
+[2026-07-03T03:52:05.300Z] [DEBUG] تعذر النوم: cant click the bed
+[2026-07-03T03:52:08.311Z] [DEBUG] تعذر النوم: cant click the bed
+[2026-07-03T03:52:11.327Z] [DEBUG] تعذر النوم: cant click the bed
+[2026-07-03T03:52:14.341Z] [DEBUG] تعذر النوم: cant click the bed
+[2026-07-03T03:52:17.346Z] [DEBUG] تعذر النوم: cant click the bed
+[2026-07-03T03:52:20.364Z] [DEBUG] تعذر النوم: cant click the bed
+[2026-07-03T03:52:23.380Z] [DEBUG] تعذر النوم: cant click the bed
+[2026-07-03T03:52:26.388Z] [DEBUG] تعذر النوم: cant click the bed
+[2026-07-03T03:52:29.395Z] [DEBUG] تعذر النوم: cant click the bed
+[2026-07-03T03:52:32.402Z] [DEBUG] تعذر النوم: cant click the bed
+[2026-07-03T03:52:35.420Z] [DEBUG] تعذر النوم: cant click the bed
+[2026-07-03T03:52:36.192Z] [DEBUG] فشل فحص حالة السيرفر: Server is offline or unreachable
+[2026-07-03T03:52:38.434Z] [DEBUG] تعذر النوم: cant click the bed
+[2026-07-03T03:52:42.492Z] [INFO] حان الليل، البوت ذهب للنوم في أقرب سرير 🛏️
+[2026-07-03T14:05:18.127Z] [DEBUG] فشل فحص حالة السيرفر: Socket closed unexpectedly while waiting for data
+[2026-07-03T14:05:39.451Z] [INFO] حدث Spawn: البوت جاهز داخل العالم
+[2026-07-03T14:05:39.459Z] [INFO] تم تفعيل نظام السلوك الطبيعي (حركة/نظر/نوم/أكل)
+[2026-07-03T14:05:41.681Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:05:44.705Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:05:47.737Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:05:50.761Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:05:53.819Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:05:56.880Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:05:59.947Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:06:02.996Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:06:06.065Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:06:09.120Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:06:12.182Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:06:12.318Z] [DEBUG] فشل فحص حالة السيرفر: Socket closed unexpectedly while waiting for data
+[2026-07-03T14:06:15.240Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:06:18.289Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:06:21.340Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:06:24.394Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:06:27.440Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:06:30.948Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:06:34.009Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:06:37.069Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:06:40.128Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:06:43.208Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:06:46.264Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:06:49.312Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:06:52.365Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:06:55.420Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:06:58.447Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:07:01.462Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:07:04.483Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:07:07.498Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:07:10.519Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:07:13.567Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:07:16.628Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:07:19.683Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:07:22.737Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:07:25.786Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:07:28.838Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:07:31.894Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:07:34.945Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:07:37.973Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:07:40.992Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:07:44.015Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:07:47.043Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:07:50.070Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:07:53.092Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:07:56.127Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:07:59.154Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:08:02.176Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:08:05.196Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:08:08.203Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:08:11.209Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:08:14.226Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:08:17.248Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:08:20.268Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:08:23.288Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:08:26.308Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:08:29.328Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:08:32.345Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:08:35.364Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:08:38.394Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:08:41.420Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:08:44.445Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:08:47.464Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:08:50.482Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:08:53.510Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:08:56.523Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:08:59.534Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:09:02.539Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:09:05.545Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:09:08.565Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:09:11.576Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:09:14.592Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:09:17.604Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:09:20.613Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:09:23.623Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:09:26.644Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:09:29.681Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:09:32.695Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:09:35.705Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:09:38.710Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:09:41.720Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:10:35.174Z] [DEBUG] فشل فحص حالة السيرفر: Socket closed unexpectedly while waiting for data
+[2026-07-03T14:10:35.535Z] [DEBUG] فشل فحص حالة السيرفر: Socket closed unexpectedly while waiting for data
+[2026-07-03T14:10:47.479Z] [INFO] حدث Spawn: البوت جاهز داخل العالم
+[2026-07-03T14:10:47.488Z] [INFO] تم تفعيل نظام السلوك الطبيعي (حركة/نظر/نوم/أكل)
+[2026-07-03T14:10:49.149Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:10:52.161Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:10:55.170Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:10:58.182Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:11:01.189Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:11:04.205Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:11:07.214Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:11:10.232Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:11:13.249Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:11:16.266Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:11:19.280Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:11:22.292Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:11:25.299Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:11:28.316Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:11:31.322Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:11:34.335Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:11:37.341Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:11:40.355Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:11:43.367Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:11:46.376Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:11:49.385Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:11:52.396Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:11:55.403Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:11:58.408Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:12:01.419Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:12:04.437Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:12:07.446Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:12:10.458Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:12:23.474Z] [INFO] حدث Spawn: البوت جاهز داخل العالم
+[2026-07-03T14:12:23.484Z] [INFO] تم تفعيل نظام السلوك الطبيعي (حركة/نظر/نوم/أكل)
+[2026-07-03T14:12:25.244Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:12:28.258Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:12:31.265Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:12:34.277Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:12:37.293Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:12:40.305Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:12:43.342Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:12:46.363Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:12:49.389Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:12:52.413Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:12:55.439Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:12:58.470Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:13:01.488Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:13:04.508Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:13:07.532Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:13:10.556Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:13:13.582Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:13:16.609Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:13:19.641Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:13:22.701Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:13:25.771Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:13:28.853Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:13:31.923Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:13:34.999Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:13:38.066Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:13:41.134Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:13:44.212Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:13:47.292Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:13:50.358Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:13:53.427Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:13:56.498Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:13:59.575Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:14:02.642Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:14:05.717Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:14:08.782Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:14:11.849Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:14:14.925Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:14:17.994Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:14:21.069Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:14:24.137Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:14:27.217Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:14:30.311Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:14:33.514Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:14:36.625Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:14:39.701Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:14:42.760Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:14:45.833Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:14:48.904Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:14:51.980Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:14:55.049Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:14:58.122Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:15:01.189Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:15:04.254Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:15:07.351Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:15:10.372Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:15:13.393Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:15:16.421Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:15:19.440Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:15:22.461Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:15:25.485Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:15:28.508Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:15:31.530Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:15:34.558Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:15:37.579Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:15:40.597Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:15:43.618Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:15:46.639Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:15:49.670Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:15:52.692Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:15:55.718Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:15:58.738Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:16:01.767Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:16:04.786Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:16:07.809Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:16:10.830Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:16:13.861Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:16:16.869Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:16:19.885Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:16:22.892Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:16:25.901Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:16:28.906Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:16:31.931Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:16:34.945Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:16:37.953Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:16:40.960Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:16:43.968Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:16:46.987Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:16:49.996Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:16:53.008Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:16:56.026Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:16:59.036Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:17:02.052Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:17:05.062Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:17:08.069Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:17:11.089Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:17:14.097Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:17:17.120Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:17:20.130Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:17:23.137Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:17:26.151Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:17:29.169Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:17:32.187Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:17:35.192Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:17:38.199Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:17:41.215Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:17:44.236Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:17:47.246Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:17:50.254Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:17:53.274Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:17:56.280Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:17:59.290Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:18:02.310Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:18:05.328Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:18:08.336Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:18:11.355Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:18:14.372Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:18:17.392Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:18:20.398Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:18:23.415Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:18:26.421Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:18:29.438Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:18:32.445Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:18:35.464Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:18:38.481Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:18:41.492Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:18:44.509Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:18:47.515Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:18:50.525Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:18:53.530Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:18:56.542Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:18:59.548Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:19:39.555Z] [DEBUG] فشل فحص حالة السيرفر: Server is offline or unreachable
+[2026-07-03T14:21:31.512Z] [INFO] حدث Spawn: البوت جاهز داخل العالم
+[2026-07-03T14:21:31.518Z] [INFO] تم تفعيل نظام السلوك الطبيعي (حركة/نظر/نوم/أكل)
+[2026-07-03T14:24:00.455Z] [INFO] تم تغيير وقت السيرفر إلى ليل 🌙
+[2026-07-03T14:24:02.920Z] [DEBUG] تعذر النوم: cant click the bed
+[2026-07-03T14:24:05.929Z] [DEBUG] تعذر النوم: cant click the bed
+[2026-07-03T14:24:08.936Z] [DEBUG] تعذر النوم: cant click the bed
+[2026-07-03T14:24:11.945Z] [DEBUG] تعذر النوم: cant click the bed
+[2026-07-03T14:24:14.955Z] [DEBUG] تعذر النوم: cant click the bed
+[2026-07-03T14:24:17.972Z] [DEBUG] تعذر النوم: cant click the bed
+[2026-07-03T14:24:20.980Z] [DEBUG] تعذر النوم: the bed is too far
+[2026-07-03T14:24:24.176Z] [INFO] حان الليل، البوت ذهب للنوم في أقرب سرير 🛏️
+[2026-07-03T14:24:27.187Z] [DEBUG] تعذر النوم: cant click the bed
+[2026-07-03T14:24:30.194Z] [DEBUG] تعذر النوم: cant click the bed
+[2026-07-03T14:24:33.200Z] [DEBUG] تعذر النوم: the bed is occupied
+[2026-07-03T14:24:36.220Z] [DEBUG] تعذر النوم: cant click the bed
+[2026-07-03T14:25:04.263Z] [INFO] البوت بدأ يتبع اللاعب X1
+[2026-07-03T14:25:30.373Z] [INFO] تم إيقاف الاتباع
+[2026-07-03T14:25:39.629Z] [DEBUG] تعذر النوم: cant click the bed
+[2026-07-03T14:25:42.648Z] [DEBUG] تعذر النوم: cant click the bed
+[2026-07-03T14:25:45.682Z] [DEBUG] تعذر النوم: cant click the bed
+[2026-07-03T14:25:48.714Z] [DEBUG] تعذر النوم: cant click the bed
+[2026-07-03T14:25:51.737Z] [DEBUG] تعذر النوم: cant click the bed
+[2026-07-03T14:25:54.764Z] [DEBUG] تعذر النوم: the bed is too far
+[2026-07-03T14:25:57.793Z] [DEBUG] تعذر النوم: the bed is too far
+[2026-07-03T14:26:00.814Z] [DEBUG] تعذر النوم: the bed is too far
+[2026-07-03T14:26:03.829Z] [DEBUG] تعذر النوم: the bed is too far
+[2026-07-03T14:26:06.847Z] [DEBUG] تعذر النوم: the bed is too far
+[2026-07-03T14:26:09.878Z] [DEBUG] تعذر النوم: cant click the bed
+[2026-07-03T14:26:12.913Z] [DEBUG] تعذر النوم: cant click the bed
+[2026-07-03T14:26:15.941Z] [DEBUG] تعذر النوم: cant click the bed
+[2026-07-03T14:26:18.975Z] [DEBUG] تعذر النوم: cant click the bed
+[2026-07-03T14:26:21.999Z] [DEBUG] تعذر النوم: cant click the bed
+[2026-07-03T14:26:25.028Z] [DEBUG] تعذر النوم: cant click the bed
+[2026-07-03T14:26:28.065Z] [DEBUG] تعذر النوم: cant click the bed
+[2026-07-03T14:26:31.085Z] [DEBUG] تعذر النوم: cant click the bed
+[2026-07-03T14:26:34.118Z] [DEBUG] تعذر النوم: cant click the bed
+[2026-07-03T14:26:37.139Z] [DEBUG] تعذر النوم: cant click the bed
+[2026-07-03T14:26:40.164Z] [DEBUG] تعذر النوم: cant click the bed
+[2026-07-03T14:27:04.235Z] [DEBUG] تعذر النوم: the bed is too far
+[2026-07-03T14:27:07.246Z] [DEBUG] تعذر النوم: the bed is too far
+[2026-07-03T14:27:10.267Z] [DEBUG] تعذر النوم: the bed is too far
+[2026-07-03T14:27:13.278Z] [DEBUG] تعذر النوم: the bed is occupied
+[2026-07-03T14:27:16.287Z] [DEBUG] تعذر النوم: the bed is occupied
+[2026-07-03T14:27:19.310Z] [DEBUG] تعذر النوم: the bed is occupied
+[2026-07-03T14:27:22.318Z] [DEBUG] تعذر النوم: the bed is occupied
+[2026-07-03T14:27:25.325Z] [DEBUG] تعذر النوم: cant click the bed
+[2026-07-03T14:27:28.341Z] [DEBUG] تعذر النوم: cant click the bed
+[2026-07-03T14:27:31.361Z] [DEBUG] تعذر النوم: cant click the bed
+[2026-07-03T14:27:34.367Z] [DEBUG] تعذر النوم: cant click the bed
+[2026-07-03T14:27:37.388Z] [DEBUG] تعذر النوم: cant click the bed
+[2026-07-03T14:27:43.768Z] [INFO] حان الليل، البوت ذهب للنوم في أقرب سرير 🛏️
+[2026-07-03T14:27:53.168Z] [INFO] حان الليل، البوت ذهب للنوم في أقرب سرير 🛏️
+[2026-07-03T14:28:02.212Z] [DEBUG] تعذر النوم: cant click the bed
+[2026-07-03T14:28:05.219Z] [DEBUG] تعذر النوم: cant click the bed
+[2026-07-03T14:28:08.227Z] [DEBUG] تعذر النوم: cant click the bed
+[2026-07-03T14:28:11.245Z] [DEBUG] تعذر النوم: cant click the bed
+[2026-07-03T14:28:14.255Z] [DEBUG] تعذر النوم: cant click the bed
+[2026-07-03T14:28:17.269Z] [DEBUG] تعذر النوم: the bed is too far
+[2026-07-03T14:28:20.285Z] [DEBUG] تعذر النوم: there are monsters nearby
+[2026-07-03T14:28:23.293Z] [DEBUG] تعذر النوم: the bed is too far
+[2026-07-03T14:28:26.300Z] [DEBUG] تعذر النوم: the bed is too far
+[2026-07-03T14:28:29.308Z] [DEBUG] تعذر النوم: the bed is too far
+[2026-07-03T14:28:32.318Z] [DEBUG] تعذر النوم: the bed is too far
+[2026-07-03T14:28:36.266Z] [INFO] حان الليل، البوت ذهب للنوم في أقرب سرير 🛏️
+[2026-07-03T14:28:45.296Z] [DEBUG] تعذر النوم: there are monsters nearby
+[2026-07-03T14:29:13.504Z] [INFO] البوت بدأ يتبع اللاعب X1
+[2026-07-03T14:33:42.495Z] [INFO] تم إيقاف الاتباع
+[2026-07-03T14:39:38.337Z] [INFO] حان الليل، البوت ذهب للنوم في أقرب سرير 🛏️
+[2026-07-03T14:42:51.377Z] [INFO] تم تغيير وقت السيرفر إلى ليل 🌙
+[2026-07-03T14:42:53.735Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T14:42:57.485Z] [INFO] حان الليل، البوت ذهب للنوم في أقرب سرير 🛏️
+[2026-07-03T14:43:39.545Z] [INFO] تم إرسال أمر سحب اللاعب X1 إلى موقع البوت
+[2026-07-03T15:22:04.291Z] [DEBUG] فشل فحص حالة السيرفر: Socket closed unexpectedly while waiting for data
+[2026-07-03T15:22:04.449Z] [DEBUG] فشل فحص حالة السيرفر: Socket closed unexpectedly while waiting for data
+[2026-07-03T15:22:15.614Z] [INFO] حدث Spawn: البوت جاهز داخل العالم
+[2026-07-03T15:22:15.621Z] [INFO] تم تفعيل نظام السلوك الطبيعي (حركة/نظر/نوم/أكل)
+[2026-07-03T15:22:17.610Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:22:20.619Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:22:23.628Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:22:26.637Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:22:29.647Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:22:32.655Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:22:35.680Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:22:38.698Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:22:41.726Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:22:44.747Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:22:47.774Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:22:50.788Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:22:53.800Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:22:56.807Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:22:59.823Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:23:02.838Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:23:05.846Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:23:08.863Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:23:11.876Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:23:14.882Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:23:17.898Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:23:20.906Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:23:23.923Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:23:26.929Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:23:29.940Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:23:32.946Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:23:35.951Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:23:38.966Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:23:41.975Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:23:44.994Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:23:48.011Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:23:51.044Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:23:54.057Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:23:57.092Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:24:00.111Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:24:03.135Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:24:06.158Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:24:09.172Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:24:12.189Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:24:15.214Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:24:18.235Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:24:21.264Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:24:24.286Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:24:27.310Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:24:30.329Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:24:33.360Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:24:36.380Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:24:39.394Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:24:42.401Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:24:45.409Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:24:48.422Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:24:51.440Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:24:54.454Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:24:57.469Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:25:00.486Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:25:03.494Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:25:06.504Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:25:09.515Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:25:12.533Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:25:15.555Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:25:18.573Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:25:21.582Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:25:24.591Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:25:27.612Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:25:30.622Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:25:33.635Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:25:36.642Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:25:39.652Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:25:42.672Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:25:45.685Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:25:48.697Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:25:51.715Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:25:54.721Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:25:57.728Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:26:00.739Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:26:03.758Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:26:06.779Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:26:09.797Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:26:12.805Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:26:15.816Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:26:18.829Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:26:21.846Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:26:24.854Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:26:27.870Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:26:30.889Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:26:33.909Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:26:36.922Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:26:39.939Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:26:42.960Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:26:45.972Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:26:48.976Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:26:51.993Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:26:55.002Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:26:58.010Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:27:01.020Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:27:04.040Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:27:04.288Z] [DEBUG] فشل فحص حالة السيرفر: Socket closed unexpectedly while waiting for data
+[2026-07-03T15:27:07.052Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:27:10.066Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:27:13.088Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:27:16.108Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:27:19.123Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:27:22.139Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:27:25.158Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:27:28.180Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:27:31.201Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:27:34.214Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:27:37.231Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:27:40.245Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:27:43.253Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:27:46.269Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:27:49.282Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:27:52.298Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:27:55.309Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:27:58.327Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:28:01.332Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:28:04.340Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:28:07.357Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:28:10.379Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:28:13.388Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:28:16.406Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:28:19.426Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:28:22.444Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:28:25.467Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:28:28.490Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:28:31.507Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:28:34.523Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:28:37.548Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:28:40.571Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:28:43.593Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:28:46.624Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:28:49.647Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:28:52.664Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:28:55.686Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:28:58.706Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:29:01.730Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:29:04.748Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:29:07.800Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:29:10.820Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:29:13.826Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:29:16.837Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:29:19.864Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:29:22.881Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:29:25.908Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:29:28.936Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:29:31.958Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:29:34.989Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:29:38.007Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:29:41.016Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:29:44.023Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:29:47.044Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:29:50.056Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:29:53.069Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:29:56.090Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:29:59.100Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:30:02.117Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:30:05.130Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:30:08.141Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:30:11.146Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:30:14.162Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:30:17.187Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:30:20.208Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:30:23.227Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:30:26.236Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:30:29.257Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:30:32.278Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:30:35.288Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:30:38.305Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:30:41.315Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:30:44.338Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:30:47.356Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:30:50.371Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:30:53.383Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:30:56.393Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:30:59.400Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:31:02.411Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:31:05.417Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:31:08.421Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:31:11.434Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:31:14.442Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:31:17.463Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:31:20.482Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:31:23.512Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:31:26.541Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:31:29.569Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:31:32.595Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:31:35.612Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:31:38.637Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-03T15:33:47.453Z] [INFO] حدث Spawn: البوت جاهز داخل العالم
+[2026-07-03T15:33:47.461Z] [INFO] تم تفعيل نظام السلوك الطبيعي (حركة/نظر/نوم/أكل)
+[2026-07-04T23:09:55.757Z] [INFO] حدث Spawn: البوت جاهز داخل العالم
+[2026-07-04T23:09:55.767Z] [INFO] تم تفعيل نظام السلوك الطبيعي (حركة/نظر/نوم/أكل)
+[2026-07-04T23:09:55.768Z] [INFO] تم تفعيل نظام Anti-AFK الاحترافي (نقطة الانطلاق: 0, 53, 0)
+[2026-07-04T23:09:58.770Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-04T23:10:01.784Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-04T23:10:04.793Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-04T23:10:07.799Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-04T23:10:10.816Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-04T23:10:13.826Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-04T23:10:16.837Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-04T23:10:19.847Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-04T23:10:22.870Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-04T23:10:25.909Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-04T23:10:28.930Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-04T23:10:31.950Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-04T23:10:34.974Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-04T23:10:37.993Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-04T23:10:41.019Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-04T23:10:44.037Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-04T23:10:47.054Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-04T23:10:50.141Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-04T23:10:53.180Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-04T23:10:56.255Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-04T23:10:59.335Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-04T23:11:02.360Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-04T23:11:05.390Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-04T23:11:08.421Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-04T23:11:11.448Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-04T23:11:14.470Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-04T23:11:17.495Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-04T23:11:20.519Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-04T23:11:23.579Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-04T23:11:26.639Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-04T23:11:29.689Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-04T23:11:32.745Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-04T23:11:35.777Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-04T23:11:38.842Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-04T23:11:41.896Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-04T23:11:45.033Z] [DEBUG] تعذر النوم: wrong block : not a bed block
+[2026-07-04T23:11:48.304Z] [INFO] حدث Spawn: البوت جاهز داخل العالم
+[2026-07-04T23:11:48.312Z] [INFO] تم تفعيل نظام السلوك الطبيعي (حركة/نظر/نوم/أكل)
+[2026-07-04T23:11:48.313Z] [INFO] تم تفعيل نظام Anti-AFK الاحترافي (نقطة الانطلاق: 146, 34, -30)
+[2026-07-04T23:11:58.598Z] [INFO] حدث Spawn: البوت جاهز داخل العالم
+[2026-07-04T23:11:58.607Z] [INFO] تم تفعيل نظام السلوك الطبيعي (حركة/نظر/نوم/أكل)
+[2026-07-04T23:11:58.608Z] [INFO] تم تفعيل نظام Anti-AFK الاحترافي (نقطة الانطلاق: 146, 34, -30)
+[2026-07-04T23:12:09.500Z] [INFO] حدث Spawn: البوت جاهز داخل العالم
+[2026-07-04T23:12:09.514Z] [INFO] تم تفعيل نظام السلوك الطبيعي (حركة/نظر/نوم/أكل)
+[2026-07-04T23:12:09.515Z] [INFO] تم تفعيل نظام Anti-AFK الاحترافي (نقطة الانطلاق: 146, 34, -30)
+[2026-07-04T23:12:20.196Z] [INFO] حدث Spawn: البوت جاهز داخل العالم
+[2026-07-04T23:12:20.210Z] [INFO] تم تفعيل نظام السلوك الطبيعي (حركة/نظر/نوم/أكل)
+[2026-07-04T23:12:20.212Z] [INFO] تم تفعيل نظام Anti-AFK الاحترافي (نقطة الانطلاق: 146, 34, -30)
+[2026-07-04T23:12:31.946Z] [INFO] حدث Spawn: البوت جاهز داخل العالم
+[2026-07-04T23:12:31.956Z] [INFO] تم تفعيل نظام السلوك الطبيعي (حركة/نظر/نوم/أكل)
+[2026-07-04T23:12:31.958Z] [INFO] تم تفعيل نظام Anti-AFK الاحترافي (نقطة الانطلاق: 146, 34, -30)
+[2026-07-04T23:12:44.842Z] [INFO] تم تفعيل نظام السلوك الطبيعي (حركة/نظر/نوم/أكل)
+[2026-07-04T23:12:44.835Z] [INFO] حدث Spawn: البوت جاهز داخل العالم
+[2026-07-04T23:12:44.843Z] [INFO] تم تفعيل نظام Anti-AFK الاحترافي (نقطة الانطلاق: 146, 34, -30)
+[2026-07-04T23:12:57.345Z] [INFO] حدث Spawn: البوت جاهز داخل العالم
+[2026-07-04T23:12:57.353Z] [INFO] تم تفعيل نظام السلوك الطبيعي (حركة/نظر/نوم/أكل)
+[2026-07-04T23:12:57.354Z] [INFO] تم تفعيل نظام Anti-AFK الاحترافي (نقطة الانطلاق: 146, 34, -30)
+[2026-07-04T23:16:49.451Z] [INFO] حدث Spawn: البوت جاهز داخل العالم
+[2026-07-04T23:16:49.460Z] [INFO] تم تفعيل نظام السلوك الطبيعي (حركة/نظر/نوم/أكل)
+[2026-07-04T23:16:49.461Z] [INFO] تم تفعيل نظام Anti-AFK الاحترافي (نقطة الانطلاق: 146, 34, -30)
+[2026-07-04T23:18:15.305Z] [INFO] حدث Spawn: البوت جاهز داخل العالم
+[2026-07-04T23:18:15.312Z] [INFO] تم تفعيل نظام السلوك الطبيعي (حركة/نظر/نوم/أكل)
+[2026-07-04T23:18:15.313Z] [INFO] تم تفعيل نظام Anti-AFK الاحترافي (نقطة الانطلاق: 143, 45, -27)
+[2026-07-04T23:27:07.598Z] [INFO] حدث Spawn: البوت جاهز داخل العالم
+[2026-07-04T23:27:07.606Z] [INFO] تم تفعيل نظام السلوك الطبيعي (حركة/نظر/نوم/أكل)
+[2026-07-04T23:27:07.607Z] [INFO] تم تفعيل نظام Anti-AFK الاحترافي (نقطة الانطلاق: 144, 47, -20)
+[2026-07-04T23:27:13.272Z] [INFO] تم إرسال أمر طرد اللاعب x.1 (السبب: يجب طلب التفعيل من ديسكورد أولاً)
+[2026-07-04T23:27:13.273Z] [INFO] تم طرد اللاعب x.1 تلقائيًا لعدم التفعيل

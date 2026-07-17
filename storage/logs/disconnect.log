@@ -1,0 +1,35 @@
+[2026-07-03T14:12:11.752Z] [WARN] انقطع الاتصال بالسيرفر (manual-reconnect)
+[2026-07-03T14:19:23.791Z] [WARN] تم طرد البوت من السيرفر: {"translate":"multiplayer.disconnect.not_whitelisted"}
+[2026-07-03T14:19:34.042Z] [WARN] تم طرد البوت من السيرفر: {"translate":"multiplayer.disconnect.not_whitelisted"}
+[2026-07-03T14:19:45.290Z] [WARN] تم طرد البوت من السيرفر: {"translate":"multiplayer.disconnect.not_whitelisted"}
+[2026-07-03T14:19:55.539Z] [WARN] تم طرد البوت من السيرفر: {"translate":"multiplayer.disconnect.not_whitelisted"}
+[2026-07-03T14:20:06.839Z] [WARN] تم طرد البوت من السيرفر: {"translate":"multiplayer.disconnect.not_whitelisted"}
+[2026-07-03T14:20:17.138Z] [WARN] تم طرد البوت من السيرفر: {"translate":"multiplayer.disconnect.not_whitelisted"}
+[2026-07-03T14:20:19.537Z] [WARN] تم طرد البوت من السيرفر: {"translate":"multiplayer.disconnect.not_whitelisted"}
+[2026-07-03T14:20:34.439Z] [WARN] تم طرد البوت من السيرفر: {"translate":"multiplayer.disconnect.not_whitelisted"}
+[2026-07-03T14:20:45.688Z] [WARN] تم طرد البوت من السيرفر: {"translate":"multiplayer.disconnect.not_whitelisted"}
+[2026-07-03T14:20:55.936Z] [WARN] تم طرد البوت من السيرفر: {"translate":"multiplayer.disconnect.not_whitelisted"}
+[2026-07-03T14:21:09.235Z] [WARN] تم طرد البوت من السيرفر: {"translate":"multiplayer.disconnect.not_whitelisted"}
+[2026-07-03T14:21:19.487Z] [WARN] تم طرد البوت من السيرفر: {"translate":"multiplayer.disconnect.not_whitelisted"}
+[2026-07-03T15:09:49.849Z] [WARN] تم طرد البوت من السيرفر: {"translate":"multiplayer.disconnect.incompatible","with":["26.1"]}
+[2026-07-03T15:10:02.088Z] [WARN] تم طرد البوت من السيرفر: {"translate":"multiplayer.disconnect.incompatible","with":["26.1"]}
+[2026-07-03T15:10:12.350Z] [WARN] تم طرد البوت من السيرفر: {"translate":"multiplayer.disconnect.incompatible","with":["26.1"]}
+[2026-07-03T15:11:21.715Z] [WARN] تم طرد البوت من السيرفر: {"translate":"multiplayer.disconnect.incompatible","with":["26.1"]}
+[2026-07-03T15:12:10.709Z] [WARN] تم طرد البوت من السيرفر: {"translate":"multiplayer.disconnect.incompatible","with":["26.1"]}
+[2026-07-03T15:13:05.616Z] [WARN] تم طرد البوت من السيرفر: {"translate":"multiplayer.disconnect.incompatible","with":["26.1"]}
+[2026-07-03T15:15:58.498Z] [WARN] تم طرد البوت من السيرفر: {"translate":"multiplayer.disconnect.incompatible","with":["26.1"]}
+[2026-07-03T15:16:16.798Z] [WARN] تم طرد البوت من السيرفر: {"translate":"multiplayer.disconnect.incompatible","with":["26.1"]}
+[2026-07-03T15:16:30.542Z] [WARN] تم طرد البوت من السيرفر: {"translate":"multiplayer.disconnect.incompatible","with":["26.1"]}
+[2026-07-04T23:11:45.123Z] [WARN] انقطع الاتصال بالسيرفر (manual-reconnect)
+[2026-07-04T23:11:56.418Z] [WARN] انقطع الاتصال بالسيرفر (socketClosed)
+[2026-07-04T23:11:56.415Z] [WARN] تم طرد البوت من السيرفر: {"type":"compound","value":{"translate":{"type":"string","value":"multiplayer.disconnect.duplicate_login"}}}
+[2026-07-04T23:12:07.711Z] [WARN] تم طرد البوت من السيرفر: {"type":"compound","value":{"translate":{"type":"string","value":"multiplayer.disconnect.duplicate_login"}}}
+[2026-07-04T23:12:07.716Z] [WARN] انقطع الاتصال بالسيرفر (socketClosed)
+[2026-07-04T23:12:17.961Z] [WARN] تم طرد البوت من السيرفر: {"type":"compound","value":{"translate":{"type":"string","value":"multiplayer.disconnect.duplicate_login"}}}
+[2026-07-04T23:12:17.966Z] [WARN] انقطع الاتصال بالسيرفر (socketClosed)
+[2026-07-04T23:12:29.260Z] [WARN] تم طرد البوت من السيرفر: {"type":"compound","value":{"translate":{"type":"string","value":"multiplayer.disconnect.duplicate_login"}}}
+[2026-07-04T23:12:29.264Z] [WARN] انقطع الاتصال بالسيرفر (socketClosed)
+[2026-07-04T23:12:41.309Z] [WARN] تم طرد البوت من السيرفر: {"type":"compound","value":{"translate":{"type":"string","value":"multiplayer.disconnect.duplicate_login"}}}
+[2026-07-04T23:12:43.426Z] [WARN] انقطع الاتصال بالسيرفر (socketClosed)
+[2026-07-04T23:12:54.810Z] [WARN] تم طرد البوت من السيرفر: {"type":"compound","value":{"translate":{"type":"string","value":"multiplayer.disconnect.duplicate_login"}}}
+[2026-07-04T23:12:54.816Z] [WARN] انقطع الاتصال بالسيرفر (socketClosed)
